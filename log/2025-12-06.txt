@@ -1,0 +1,97 @@
+WEBUI自动化测试日志-2025-12-06 11:42:20,509-INFO-logs.py-[line:29]-test
+WEBUI自动化测试日志-2025-12-06 13:58:52,872-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:40:09,121-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:42:47,894-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:42:52,529-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:48:04,191-DEBUG-baiduTest.py-[line:17]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 14:50:51,601-DEBUG-baiduTest.py-[line:17]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 14:52:16,423-DEBUG-baiduTest.py-[line:17]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 14:53:26,417-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:53:37,416-DEBUG-baiduTest.py-[line:17]-用例执行出错：Message: 
+
+WEBUI自动化测试日志-2025-12-06 14:54:47,074-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:54:47,820-DEBUG-baiduTest.py-[line:13]-测试数据为None
+WEBUI自动化测试日志-2025-12-06 14:54:58,155-DEBUG-baiduTest.py-[line:18]-用例执行出错：Message: 
+
+WEBUI自动化测试日志-2025-12-06 14:55:29,286-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:55:30,039-DEBUG-baiduTest.py-[line:13]-测试数据为None
+WEBUI自动化测试日志-2025-12-06 14:55:39,490-DEBUG-baiduTest.py-[line:18]-用例执行出错：Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.176)
+
+WEBUI自动化测试日志-2025-12-06 14:56:23,269-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:56:23,998-DEBUG-baiduTest.py-[line:13]-测试数据为None
+WEBUI自动化测试日志-2025-12-06 14:56:34,316-DEBUG-baiduTest.py-[line:18]-用例执行出错：Message: 
+
+WEBUI自动化测试日志-2025-12-06 14:57:09,708-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 14:57:10,470-DEBUG-baiduTest.py-[line:11]-类名为：BaiduTest，方法名为runTest
+WEBUI自动化测试日志-2025-12-06 14:57:10,487-DEBUG-baiduTest.py-[line:14]-测试数据为None
+WEBUI自动化测试日志-2025-12-06 14:57:11,539-DEBUG-baiduTest.py-[line:19]-用例执行出错：Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.176)
+
+WEBUI自动化测试日志-2025-12-06 15:00:20,093-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:00:20,764-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:00:20,764-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:00:31,113-DEBUG-baiduTest.py-[line:20]-用例执行出错：Message: 
+
+WEBUI自动化测试日志-2025-12-06 15:01:35,441-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:01:36,195-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:01:36,195-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:01:36,374-DEBUG-baiduTest.py-[line:20]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:03:40,010-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:03:40,759-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:03:40,774-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:03:41,959-ERROR-baiduTest.py-[line:21]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:18:23,234-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:18:23,946-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:18:23,962-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:18:25,255-ERROR-baiduTest.py-[line:21]-用例执行出错：None
+WEBUI自动化测试日志-2025-12-06 15:21:45,321-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:21:48,466-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:21:49,421-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:21:49,438-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:21:50,730-ERROR-baiduTest.py-[line:21]-用例执行出错：None
+WEBUI自动化测试日志-2025-12-06 15:22:42,787-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:22:43,488-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:22:43,488-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:22:44,674-ERROR-baiduTest.py-[line:21]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:26:58,238-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:26:58,254-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:26:58,254-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:38:26,668-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:38:26,668-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:38:26,668-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:39:31,342-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:39:31,357-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:39:31,357-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:41:26,723-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:41:26,739-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:41:26,739-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:41:38,870-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:41:38,870-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:41:38,870-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:42:05,703-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:42:05,703-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:42:05,703-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduPage' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:42:58,118-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:42:58,118-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:42:58,118-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:46:34,234-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:46:45,597-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:47:32,449-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:47:35,484-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:48:24,696-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:48:24,696-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:48:27,891-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:48:54,286-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:48:54,302-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:48:57,296-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:48:59,707-ERROR-baiduTest.py-[line:22]-用例执行出错：'BaiduTest' object has no attribute 'driver'
+WEBUI自动化测试日志-2025-12-06 15:51:46,242-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:51:49,401-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:51:53,376-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 15:53:13,193-DEBUG-baiduTest.py-[line:12]-类名为：BaiduTest，方法名为searchE
+WEBUI自动化测试日志-2025-12-06 15:53:13,193-DEBUG-baiduTest.py-[line:15]-测试数据为python
+WEBUI自动化测试日志-2025-12-06 15:53:16,263-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
+WEBUI自动化测试日志-2025-12-06 16:49:57,771-DEBUG-driver.py-[line:24]-谷歌浏览器已成功启动
